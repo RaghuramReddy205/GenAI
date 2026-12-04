@@ -1,537 +1,613 @@
-# ULTIMATE MASTER PROMPT
-## Build a Production-Ready RAG Platform Using FastAPI and React
+# 🧠 Production-Ready RAG Platform Using FastAPI and React
 
-Act as a world-class full-stack developer, senior UI/UX designer, 3D web designer, and AI engineer. Build a complete, production-ready **Retrieval-Augmented Generation (RAG) Platform** using **React + Vite for the frontend and Python FastAPI for the backend**.
+<p align="center">
+  <strong>An intelligent AI-powered document assistant that transforms your documents into searchable knowledge and generates context-aware answers using Retrieval-Augmented Generation (RAG).</strong>
+</p>
 
-The application should look and feel like a premium AI product built by a top technology company. Do not create a basic dashboard or an ordinary chatbot. Create an immersive, visually stunning, human-friendly AI document assistant with excellent usability, realistic interactions, and a professional design system.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/RAG-AI%20Powered-purple" />
+  <img src="https://img.shields.io/badge/Status-In%20Development-orange" />
+</p>
 
-# 1. Project Vision
+---
 
-Build an intelligent document assistant that allows users to upload their documents and ask questions about their content.
+## 📌 Overview
 
-The system must:
-- Accept PDF, DOCX, and TXT documents.
-- Extract and process document content.
-- Split content into meaningful chunks.
-- Generate semantic embeddings.
-- Store embeddings in a vector database.
-- Understand questions using semantic search.
-- Retrieve the most relevant document sections.
-- Send retrieved context to an LLM.
-- Generate accurate, context-based answers.
-- Display source documents and relevant references.
-- Avoid making up answers when information is unavailable.
+**Production-Ready RAG Platform Using FastAPI and React** is an AI-powered document intelligence system designed to help users interact with their documents through natural-language conversations.
 
-The experience should feel like speaking with a knowledgeable, friendly research assistant.
+Traditional document searching often requires users to manually read large files, locate relevant information, and interpret complex content. This platform simplifies the process by combining semantic search with Large Language Models (LLMs).
 
-# 2. Visual Design Direction
+Users can upload documents such as PDF, DOCX, and TXT files, ask questions in natural language, and receive contextually relevant answers generated from the uploaded content.
 
-Create an exceptional visual identity with a combination of:
+The system uses Retrieval-Augmented Generation (RAG), a technique that retrieves relevant information from an external knowledge source before generating an answer. This helps ground AI responses in the user's documents and provides supporting source references.
 
-- Premium dark interface.
-- Deep midnight navy and charcoal backgrounds.
-- Electric blue, cyan, and violet accent colors.
-- Subtle gradients and ambient lighting.
-- Transparent glassmorphism cards.
-- Soft shadows and elegant borders.
-- Beautiful typography and generous spacing.
-- Minimal but meaningful icons.
-- Smooth transitions and micro-interactions.
+The project combines a modern React frontend, a FastAPI backend, an embedding model, a vector database, and an LLM to create a seamless and interactive AI document assistant.
 
-Use a consistent design system across every page.
+## 🎯 Project Objectives
 
-Avoid excessive neon, clutter, unnecessary animations, and generic AI-generated dashboard layouts.
+- Build an intelligent document question-answering system.
+- Implement a complete Retrieval-Augmented Generation pipeline.
+- Enable semantic search across uploaded documents.
+- Generate context-aware answers using an LLM.
+- Reduce unsupported AI responses by grounding answers in retrieved content.
+- Provide source references for generated answers.
+- Develop a modern, interactive, and human-friendly user interface.
+- Design a modular and maintainable full-stack AI application.
 
-# 3. Hero Landing Page
+## ✨ Key Features
 
-Design a spectacular landing page.
+### 📄 Intelligent Document Processing
+- Upload PDF, DOCX, and TXT files.
+- Extract text from uploaded documents.
+- Split large documents into smaller meaningful chunks.
+- Generate embeddings for document chunks.
+- Index documents for efficient semantic retrieval.
 
-Main headline:
+### 🔍 Semantic Search
+- Search documents based on meaning rather than exact keywords.
+- Retrieve relevant document chunks using vector similarity.
+- Support contextual queries.
+- Retrieve information from multiple documents.
 
-"Your Documents. Your Knowledge. One Intelligent AI."
-
-Supporting text:
-
-"Meet your personal AI research assistant. Upload your documents, ask anything, and discover answers backed by your own knowledge."
-
-Add two prominent buttons:
-- Explore the Platform
-- Start Asking AI
-
-Create a visually impressive 3D hero illustration containing:
-- A glowing artificial intelligence brain.
-- Floating PDF and document cards.
-- Connected neural network nodes.
-- Animated information particles.
-- A holographic vector database.
-- Light trails connecting documents to the AI brain.
-
-Use mouse movement and scroll position to create subtle 3D parallax depth.
-
-Add a small animated status indicator:
-
-"AI Knowledge Engine Online"
-
-The hero section should immediately communicate intelligence, trust, and innovation.
-
-# 4. Navigation Bar
-
-Create a premium floating navigation bar with:
-- Logo: KNOWLEDGE AI
-- Home
-- Features
-- How It Works
-- Technology
-- AI Workspace
-- Sign In / Get Started
-
-Requirements:
-- Sticky navigation.
-- Transparent glass background.
-- Smooth scrolling.
-- Active section indicator.
-- Responsive mobile navigation.
-- Elegant hover effects.
-
-# 5. About the Platform
-
-Create an engaging section explaining RAG in simple language.
-
-Heading:
-
-"AI That Understands Your Knowledge"
-
-Description:
-
-"Traditional AI answers from general knowledge. Our RAG platform first searches your own documents, retrieves relevant information, and then uses AI to generate answers based on that information."
-
-Use a visually appealing comparison:
-
-Traditional AI:
-- Relies on general model knowledge.
-- May produce unsupported answers.
-- Does not automatically know your private documents.
-
-Our RAG Platform:
-- Searches uploaded documents.
-- Retrieves relevant information.
-- Generates context-based answers.
-- Displays source references.
-
-# 6. Interactive RAG Architecture
-
-Create an animated, visually rich RAG pipeline.
-
-Display these stages as connected 3D cards:
-
-1. Document Upload
-2. Text Extraction
-3. Text Chunking
-4. Embedding Generation
-5. Vector Database
-6. Semantic Retrieval
-7. LLM Processing
-8. Final Answer with Sources
-
-When a user hovers over a stage:
-- Highlight the selected stage.
-- Show a short explanation.
-- Animate the connecting lines.
-- Display relevant technology information.
-
-Use flowing particles to represent information moving between stages.
-
-Make the architecture easy to understand for students and developers.
-
-# 7. Main AI Workspace
-
-This is the most important part of the application.
-
-Build a complete, modern AI document assistant workspace.
-
-Layout:
-
-**Left Sidebar**
-- New Chat
-- Upload Documents
-- My Documents
-- Recent Conversations
-- Search History
-- Settings
-- User Profile
-
-**Main Chat Area**
-- Friendly AI welcome message.
-- Suggested questions.
-- Chat input with attachment button.
-- Send button.
-- Typing animation.
-- Streaming response support where possible.
-- Markdown-formatted AI responses.
-- Code block support.
-- Copy answer button.
-- Regenerate answer button.
-- Clear conversation option.
-
-Welcome message:
-
-"Hello! I'm your AI knowledge assistant. Upload your documents and ask me anything. I'll search your files and provide answers with supporting sources."
-
-Suggested prompts:
-- Summarise my uploaded document.
-- Explain this topic in simple words.
-- Find important concepts.
-- Generate questions from my document.
-- Compare two uploaded documents.
-
-**Right Information Panel**
-- Uploaded document information.
-- Number of indexed documents.
-- Total document chunks.
-- Retrieval status.
-- Selected source references.
-- Processing status.
-
-The interface should feel natural, responsive, and humanised rather than robotic.
-
-# 8. Document Upload Experience
-
-Create a beautiful drag-and-drop document upload interface.
-
-Features:
-- Drag and drop files.
-- Browse files.
-- Support PDF, DOCX, and TXT.
-- Display file name, size, and type.
-- Upload progress bar.
-- Processing animation.
-- Success and failure notifications.
-- Remove document option.
-- Re-index document option.
-
-Display processing stages:
-
-Uploading → Extracting → Chunking → Embedding → Indexing → Completed.
-
-Use meaningful status messages instead of generic loading spinners.
-
-Example:
-
-"Reading your document..."
-"Understanding the content..."
-"Creating searchable knowledge..."
-"Your document is ready!"
-
-Do not show a successful indexing status unless the backend confirms it.
-
-# 9. AI Chat Experience
-
-Create a high-quality conversational interface.
-
-The assistant must:
-- Understand natural-language questions.
-- Answer based on retrieved document context.
-- Provide clear and structured explanations.
+### 🤖 AI-Powered Question Answering
+- Ask natural-language questions about uploaded documents.
+- Generate context-aware answers using an LLM.
 - Support follow-up questions.
-- Display source references.
-- Mention the source document name.
-- Show relevant page numbers or chunk references when available.
-- Clearly communicate when the uploaded documents do not contain enough information.
+- Summarize complex document content.
+- Explain technical concepts in simpler language.
+
+### 📚 Source-Based Responses
+- Display source documents used to generate answers.
+- Provide relevant chunk or page references when available.
+- Improve answer traceability.
+- Avoid fabricated source citations.
+
+### 🎨 Modern User Interface
+- Interactive React-based workspace.
+- Premium dark-themed interface.
+- Responsive design for different screen sizes.
+- Smooth animations and parallax effects.
+- Drag-and-drop document upload.
+- Interactive AI chat interface.
+- Document management dashboard.
+- Loading, error, and success states.
+
+### ⚙️ Backend Capabilities
+- REST API using FastAPI.
+- Document upload and validation.
+- Text extraction and chunking.
+- Embedding generation.
+- Vector database integration.
+- Retrieval pipeline.
+- LLM integration.
+- API error handling and logging.
+
+---
+
+# 🏗️ System Architecture
+
+The application follows a modular client-server architecture.
+
+```mermaid
+flowchart TD
+    A[User] --> B[React Frontend]
+
+    B --> C[FastAPI Backend]
+
+    C --> D[Document Upload]
+    D --> E[Text Extraction]
+    E --> F[Text Chunking]
+    F --> G[Embedding Generation]
+    G --> H[Vector Database]
+
+    B --> I[User Question]
+    I --> C
+    C --> J[Query Embedding]
+    J --> K[Semantic Retrieval]
+    K --> H
+
+    H --> L[Relevant Document Chunks]
+    L --> M[Context Construction]
+    M --> N[Large Language Model]
+
+    N --> O[Context-Aware Answer]
+    O --> P[Source References]
+    P --> B
+```
+
+### Architecture Components
+
+| Component | Responsibility |
+|---|---|
+| React Frontend | User interface, document uploads, chat, and visualization |
+| FastAPI Backend | API handling and application logic |
+| Document Processor | Extracts text from uploaded files |
+| Text Chunker | Divides documents into smaller meaningful sections |
+| Embedding Model | Converts text into numerical vector representations |
+| Vector Database | Stores embeddings and document metadata |
+| Retriever | Finds relevant document chunks using semantic similarity |
+| LLM | Generates natural-language answers using retrieved context |
+| Source Metadata | Tracks document and chunk references |
+
+---
+
+# 🔄 How the RAG Pipeline Works
+
+The system consists of two major workflows.
+
+## 1. Document Ingestion Pipeline
+
+When a user uploads a document, the following steps occur:
+
+**Step 1 — Document Upload**
+
+The user uploads a PDF, DOCX, or TXT file through the React interface.
+
+**Step 2 — Text Extraction**
+
+The backend extracts readable text from the uploaded document.
+
+**Step 3 — Text Chunking**
+
+The extracted text is divided into smaller chunks. Chunking helps the retrieval system identify relevant sections without processing the entire document at once.
+
+**Step 4 — Embedding Generation**
+
+An embedding model converts each chunk into a numerical vector representing its semantic meaning.
+
+**Step 5 — Vector Storage**
+
+The generated embeddings, document metadata, and associated text chunks are stored in a vector database.
+
+The document is now ready for semantic retrieval.
+
+```mermaid
+flowchart LR
+    A[Upload Document] --> B[Extract Text]
+    B --> C[Chunk Text]
+    C --> D[Generate Embeddings]
+    D --> E[Store in Vector DB]
+    E --> F[Document Indexed]
+```
+
+## 2. Question Answering Pipeline
+
+When a user asks a question:
+
+**Step 1 — User Query**
+
+The user enters a natural-language question.
+
+**Step 2 — Query Embedding**
+
+The question is converted into a vector using the embedding model.
+
+**Step 3 — Semantic Retrieval**
+
+The vector database searches for document chunks that are semantically similar to the question.
+
+**Step 4 — Context Construction**
+
+The retrieved chunks are combined into relevant context.
+
+**Step 5 — LLM Processing**
+
+The LLM receives the user question and retrieved context to generate an answer.
+
+**Step 6 — Answer Generation**
+
+The system returns a structured response containing the generated answer and supporting source references.
+
+```mermaid
+flowchart LR
+    A[User Question] --> B[Query Embedding]
+    B --> C[Semantic Search]
+    C --> D[Retrieve Relevant Chunks]
+    D --> E[Build Context]
+    E --> F[LLM]
+    F --> G[Generate Answer]
+    G --> H[Display Answer and Sources]
+```
+
+---
+
+# 🧰 Technology Stack
+
+## Frontend
+
+| Technology | Purpose |
+|---|---|
+| React.js | Component-based user interface |
+| Vite | Frontend development and build tooling |
+| JavaScript / TypeScript | Frontend programming |
+| Tailwind CSS | Responsive styling |
+| Framer Motion | UI animations |
+| Three.js | 3D visual elements |
+| React Three Fiber | React-based 3D rendering |
+| GSAP | Scroll-triggered animations |
+| Lucide React | Interface icons |
+
+## Backend
+
+| Technology | Purpose |
+|---|---|
+| Python | Core backend programming |
+| FastAPI | REST API development |
+| Uvicorn | ASGI server |
+| Pydantic | Data validation |
+| PyMuPDF | PDF text extraction |
+| python-docx | DOCX text extraction |
+
+## AI and RAG
+
+| Technology | Purpose |
+|---|---|
+| Sentence Transformers | Text embedding generation |
+| ChromaDB / FAISS | Vector storage and similarity search |
+| OpenAI API / Compatible LLM | Contextual answer generation |
+| LangChain / Custom RAG Logic | RAG pipeline orchestration |
+
+## Development Tools
+
+| Tool | Purpose |
+|---|---|
+| Visual Studio Code | Development environment |
+| Git | Version control |
+| GitHub | Source code management |
+| Postman | API testing |
+| Docker | Containerization, if configured |
+
+*The final implementation may use a subset of these technologies depending on the selected configuration.*
+
+---
+
+# 📂 Project Structure
+
+```text
+rag-platform/
+│
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── layouts/
+│   │   ├── hooks/
+│   │   ├── services/
+│   │   ├── assets/
+│   │   ├── styles/
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   │
+│   ├── package.json
+│   └── vite.config.js
+│
+├── backend/
+│   ├── app/
+│   │   ├── api/
+│   │   ├── core/
+│   │   ├── models/
+│   │   ├── schemas/
+│   │   ├── services/
+│   │   ├── rag/
+│   │   ├── database/
+│   │   └── main.py
+│   │
+│   ├── requirements.txt
+│   └── .env.example
+│
+├── .gitignore
+├── README.md
+└── LICENSE
+```
+
+*The structure may evolve as additional features are implemented.*
+
+---
+
+# 🚀 Installation and Setup
+
+## Prerequisites
+
+Ensure the following are installed:
+
+- Python 3.10 or higher
+- Node.js and npm
+- Git
+- Visual Studio Code
+- An API key for the configured LLM provider, if required
+
+## 1. Clone the Repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+```
+
+Navigate to the project:
+
+```bash
+cd YOUR_REPOSITORY
+```
+
+## 2. Setup the Backend
+
+Navigate to the backend folder:
+
+```bash
+cd backend
+```
+
+Create a virtual environment:
+
+```bash
+python -m venv venv
+```
+
+Activate the virtual environment.
+
+**Windows:**
+
+```bash
+venv\Scripts\activate
+```
+
+**Linux / macOS:**
+
+```bash
+source venv/bin/activate
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Configure environment variables by creating a `.env` file based on `.env.example`.
 
 Example:
 
-User: "What is machine learning?"
+```env
+LLM_API_KEY=your_api_key_here
+LLM_MODEL=your_configured_model
+EMBEDDING_MODEL=your_embedding_model
+VECTOR_DB_PATH=./vector_store
+```
 
-AI:
-"Machine learning is a branch of artificial intelligence that enables computers to learn patterns from data and make predictions without being explicitly programmed for every task."
+Do not commit your `.env` file or expose API keys.
 
-Sources:
+Start the FastAPI server:
+
+```bash
+uvicorn app.main:app --reload
+```
+
+Backend URL:
+
+```text
+http://localhost:8000
+```
+
+Swagger API documentation:
+
+```text
+http://localhost:8000/docs
+```
+
+## 3. Setup the Frontend
+
+Open a new terminal.
+
+Navigate to the frontend folder:
+
+```bash
+cd frontend
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the React development server:
+
+```bash
+npm run dev
+```
+
+Frontend URL:
+
+```text
+http://localhost:5173
+```
+
+## 4. Run the Application
+
+1. Start the FastAPI backend.
+2. Start the React frontend.
+3. Open the frontend URL in your browser.
+4. Upload a document.
+5. Wait for document processing and indexing.
+6. Ask a question about the uploaded document.
+7. Review the AI-generated answer and source references.
+
+---
+
+# 🔌 API Endpoints
+
+The following endpoints represent the intended API design. Update this section to match the actual implemented routes.
+
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/api/documents/upload` | Upload and process a document |
+| GET | `/api/documents` | Retrieve uploaded documents |
+| GET | `/api/documents/{document_id}` | Retrieve document details |
+| DELETE | `/api/documents/{document_id}` | Delete a document |
+| POST | `/api/documents/{document_id}/reindex` | Reprocess a document |
+| POST | `/api/chat` | Ask a question using RAG |
+| GET | `/api/conversations` | Retrieve conversation history |
+| GET | `/api/health` | Check backend health |
+
+---
+
+# 💡 Example Usage
+
+### Input
+
+Document: `Machine_Learning.pdf`
+
+Question:
+
+"What is Machine Learning?"
+
+### RAG Processing
+
+1. The question is converted into an embedding.
+2. The system retrieves relevant chunks from `Machine_Learning.pdf`.
+3. The retrieved text is provided to the LLM.
+4. The LLM generates an answer using the available context.
+
+### Expected Output
+
+**Answer:**
+
+Machine Learning is a branch of Artificial Intelligence that enables computers to learn patterns from data and make predictions or decisions without being explicitly programmed for every task.
+
+**Source:**
+
 - Machine_Learning.pdf
-- Page 4 (if page metadata is available)
-
-When information is unavailable, respond honestly:
-
-"I couldn't find sufficient information about this topic in your uploaded documents. Try uploading a relevant document or asking another question."
-
-Never fabricate citations, page numbers, or document references.
-
-# 10. Additional Features
-
-Build these professional features:
-
-- Document library.
-- Multiple document uploads.
-- Multi-document question answering.
-- Conversation history.
-- Document search.
-- Document summarisation.
-- Context-aware follow-up questions.
-- Source citation panel.
-- Dark/light theme toggle.
-- Responsive dashboard.
-- User authentication.
-- User-specific document isolation.
-- Loading, error, empty, and success states.
-- Toast notifications.
-- Settings page.
-- Feedback buttons for AI responses.
-
-# 11. Technology Stack
-
-Frontend:
-- React.js
-- Vite
-- JavaScript or TypeScript
-- Tailwind CSS
-- Framer Motion
-- Three.js
-- React Three Fiber
-- Drei
-- GSAP with ScrollTrigger
-- Lucide React icons
-
-Backend:
-- Python
-- FastAPI
-- REST APIs
-- Pydantic
-- Uvicorn
-
-RAG Pipeline:
-- LangChain or a modular custom RAG implementation.
-- Sentence Transformers for embeddings.
-- ChromaDB or FAISS for vector storage.
-- PDF extraction using PyMuPDF.
-- DOCX extraction using python-docx.
-- TXT file processing.
-- OpenAI API or another configurable LLM provider.
-
-Database:
-- SQLite for a local prototype or PostgreSQL for production.
-- Store user information, document metadata, and conversation history.
-
-Development:
-- Git and GitHub.
-- Environment variables using .env.
-- Postman for API testing.
-- Docker support where practical.
-
-Keep the architecture modular so that embedding models, vector databases, and LLM providers can be changed without rewriting the entire application.
-
-# 12. Backend Functionality
-
-Do not create only a frontend demonstration.
-
-Implement actual FastAPI endpoints such as:
-
-- POST /api/documents/upload
-- GET /api/documents
-- GET /api/documents/{document_id}
-- DELETE /api/documents/{document_id}
-- POST /api/documents/{document_id}/reindex
-- POST /api/chat
-- GET /api/conversations
-- GET /api/health
-
-Connect the React frontend to these APIs.
-
-Implement:
-- File validation.
-- Secure file handling.
-- Text extraction.
-- Chunking.
-- Embedding generation.
-- Vector storage.
-- Similarity-based retrieval.
-- Context construction.
-- LLM response generation.
-- Source metadata.
-- Proper exception handling.
-- API validation.
-- Logging.
+- Relevant document section or page, when available
+
+If the uploaded documents do not contain sufficient information, the system should communicate this limitation instead of inventing an answer.
+
+---
+
+# 🔐 Security and Reliability
+
+The platform is designed with the following security and reliability considerations:
+
+- Secure file validation.
+- File type and size restrictions.
+- Backend-only API key management.
+- Environment variable configuration.
+- Error handling and logging.
+- User-level document isolation when authentication is implemented.
+- Protection against unauthorized document access.
+- Source-grounded answer generation.
+- Avoiding fabricated citations.
+- Graceful handling of unavailable LLM services.
 
-Never expose API keys in frontend code. Use environment variables and backend-only secrets.
+These capabilities should be verified against the final implementation before describing the platform as production-ready.
 
-Add appropriate authentication and user-level access controls if implementing multi-user support.
+---
 
-# 13. Animation and Parallax Effects
+# 🧪 Testing
 
-Make the website visually extraordinary but smooth.
+Recommended testing procedures:
 
-Implement:
-- 3D floating AI elements.
-- Mouse-following parallax.
-- Scroll-triggered animations.
-- Animated gradient backgrounds.
-- Floating document cards.
-- Neural network particle effects.
-- Smooth section transitions.
-- Glassmorphism hover effects.
-- Animated pipeline connections.
-- Subtle button interactions.
-- Elegant page transitions.
-- Scroll-based depth effects.
+### Backend Testing
+- Validate document upload endpoints.
+- Test text extraction for supported formats.
+- Verify chunk generation.
+- Verify embedding creation.
+- Test vector retrieval.
+- Validate LLM response generation.
+- Test invalid files and API errors.
 
-Use GSAP ScrollTrigger and Framer Motion carefully.
+### Frontend Testing
+- Verify document upload UI.
+- Test drag-and-drop functionality.
+- Check chat interactions.
+- Validate loading and error states.
+- Test responsive layouts.
+- Verify source references are displayed correctly.
 
-Animations should be smooth and lightweight. Respect reduced-motion settings and avoid unnecessary GPU-intensive effects.
+### End-to-End Testing
+- Upload a document.
+- Ask a relevant question.
+- Verify the retrieved content.
+- Confirm the answer is grounded in the document.
+- Ask an unrelated question.
+- Verify the system handles insufficient context appropriately.
 
-# 14. Other Website Sections
+---
 
-Create these sections below the hero:
+# 📈 Future Enhancements
 
-**Features**
-Showcase semantic search, document understanding, contextual answers, citations, and multi-document support.
+Potential improvements include:
 
-**How It Works**
-Explain the complete document-to-answer workflow with animated illustrations.
+- Multi-user authentication and authorization.
+- Persistent conversation history.
+- Advanced hybrid search using vector and keyword retrieval.
+- Reranking for improved retrieval accuracy.
+- Support for larger document collections.
+- OCR for scanned documents.
+- Multilingual document support.
+- Streaming AI responses.
+- Advanced document summarization.
+- Question generation from uploaded documents.
+- Document comparison.
+- Evaluation metrics for retrieval quality and answer faithfulness.
+- Docker-based deployment.
+- Cloud deployment.
+- Monitoring and analytics dashboard.
+- Role-based access control.
 
-**Technology Stack**
-Display the technologies in attractive cards with their logos and descriptions.
+---
 
-**Use Cases**
-Show applications in:
-- Education.
-- Research.
-- Business documentation.
-- Technical manuals.
-- Legal document research.
-- Personal knowledge management.
-
-**Statistics**
-Display live values from the backend where possible:
-- Documents indexed.
-- Total chunks.
-- Conversations.
-- System status.
+# 🎓 Learning Outcomes
 
-Never invent real-time statistics. Use clearly labelled demo data only when the backend is not connected.
+This project provides practical experience in:
 
-**Final Call to Action**
+- Retrieval-Augmented Generation.
+- Large Language Model integration.
+- Semantic search.
+- Embedding mechanisms.
+- Vector databases.
+- Natural Language Processing.
+- FastAPI backend development.
+- React frontend development.
+- REST API integration.
+- Document processing.
+- Full-stack application architecture.
+- AI application security and reliability.
+- Modern UI/UX development.
 
-"Turn Your Documents Into Intelligence."
+---
 
-Button: "Launch AI Workspace"
+# 🌟 Why This Project?
 
-**Footer**
-Include project name, navigation, technology credits, GitHub link placeholder, and copyright information.
+Most traditional document systems rely on keyword matching and manual reading.
 
-# 15. Humanised User Experience
+This platform introduces a more intelligent way to interact with information by combining semantic retrieval with generative AI.
 
-The application should communicate like a friendly, intelligent assistant.
+Instead of searching through hundreds of pages manually, users can ask questions and receive relevant answers supported by their documents.
 
-Use natural language for all interface messages.
+The project demonstrates how modern AI technologies can be integrated into a practical, user-friendly, full-stack application.
 
-Examples:
-- "Welcome back! What would you like to explore today?"
-- "Your document is being prepared."
-- "I've found three relevant sections in your documents."
-- "Here is what your document says."
-- "I couldn't find enough information to answer confidently."
+---
 
-Avoid robotic messages such as:
-- "Request processed."
-- "Operation successful."
-- "Data execution completed."
+# 👨‍💻 Author
 
-Add helpful empty states and clear instructions so first-time users can easily understand the platform.
+**S. Raghuram Reddy**
 
-# 16. Code Quality and Project Structure
+Computer Science and Information Technology  
+Interested in Full-Stack Development, Artificial Intelligence, and Generative AI.
 
-Create a clean, modular project structure.
+---
 
-Suggested structure:
+# 📄 License
 
-rag-platform/
-  frontend/
-    src/
-      components/
-      pages/
-      layouts/
-      hooks/
-      services/
-      assets/
-      styles/
-      App.jsx
-      main.jsx
-    package.json
-    vite.config.js
+This project is intended for educational and research purposes.
 
-  backend/
-    app/
-      api/
-      core/
-      models/
-      schemas/
-      services/
-      rag/
-      database/
-      main.py
-    requirements.txt
-    .env.example
+Choose an appropriate open-source license, such as the MIT License, before publishing the repository.
 
-  README.md
-  .gitignore
+---
 
-Separate UI components, API services, RAG logic, database operations, and configuration.
-
-Do not put the entire application into one file.
-
-# 17. Final Deliverables
-
-Generate the complete working project.
-
-I expect:
-
-1. Complete frontend source code.
-2. Complete FastAPI backend source code.
-3. requirements.txt.
-4. package.json.
-5. .env.example.
-6. Database setup.
-7. Working document upload.
-8. Actual RAG processing pipeline.
-9. Working semantic retrieval.
-10. LLM integration.
-11. Source citations.
-12. Responsive premium UI.
-13. 3D parallax animations.
-14. Error handling and validation.
-15. README with installation and execution instructions.
-
-Provide the complete code for every required file. Do not use placeholders for core functionality. If an external API key or service is required, explain how to configure it and provide a safe example configuration.
-
-# 18. Execution Instructions
-
-Make the project easy to run locally.
-
-Provide exact commands for:
-
-Frontend:
-- Install dependencies.
-- Start the Vite development server.
-
-Backend:
-- Create a Python virtual environment.
-- Install requirements.
-- Configure environment variables.
-- Start FastAPI using Uvicorn.
-
-Explain how to open the application, upload a document, ask questions, and verify that the RAG pipeline is working.
-
-Include a health-check endpoint and explain how to test the backend using Swagger UI.
-
-# FINAL QUALITY REQUIREMENT
-
-The final result must look like a premium, modern AI SaaS product — not a college-level static website.
-
-Prioritise these four things equally:
-
-1. Stunning, humanised UI/UX.
-2. Smooth 3D parallax and interactive animations.
-3. A genuinely functional RAG pipeline.
-4. Clean, secure, production-oriented code.
-
-Build the application end-to-end. First establish the complete project structure, then implement the backend and frontend, connect them, and verify the complete document upload → retrieval → AI answer → source citation workflow.
-
-Do not stop after generating the landing page. The final application must include a working AI workspace and a real backend-connected document assistant.
+<p align="center">
+  <strong>Transforming Documents into Intelligence 🚀</strong>
+</p>
